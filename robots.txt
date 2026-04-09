@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lightbryan26.github.io/us-plumbing-and-remo-c0974/sitemap.xml
